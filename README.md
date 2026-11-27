@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Kiet (Jerry Studio) 👋
 
-<!--
-**kietvt3195/kietvt3195** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Fast-Turnaround Landing Pages, Excel/CSV Automation & Custom Interactive Web Tools (24–72h Delivery)**
 
-Here are some ideas to get you started:
+👉 **Live Portfolio & Interactive Demos:** [https://kietvt3195.github.io/portfolio/](https://kietvt3195.github.io/portfolio/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Try 3 Live Interactive Demos (Zero Static Mockups)
+| Service | Live Demo | Typical Turnaround | Starting Rate |
+| :--- | :--- | :---: | :--- |
+| **Responsive B2B Landing Page** | [Launch Landing Page Demo](https://kietvt3195.github.io/portfolio/demos/landing-page/index.html) | 48h | **\$25 – \$85** *(600k – 1.5M VNĐ)* |
+| **CSV / Excel Auto-Cleaner & Analytics** | [Launch Excel Automation Demo](https://kietvt3195.github.io/portfolio/demos/excel-automation/index.html) | 24–48h | **\$25 – \$85** *(400k – 1.2M VNĐ)* |
+| **Interactive B2B Quote Calculator** | [Launch Quote Estimator Demo](https://kietvt3195.github.io/portfolio/demos/quote-calculator/index.html) | 48–72h | **\$30 – \$95** *(800k – 2.2M VNĐ)* |
+
+---
+
+### 💡 How I Work (VI & EN Support)
+- **24h Quick Preview:** Review a working layout or 10-row sample output before full commitment.
+- **Zero Hosting Bloat:** Static web deliverables run 100% free on GitHub Pages, Netlify, or Vercel.
+- **Clean Handover:** Well-structured source code + step-by-step usage guide.
+
+---
+
+### 📬 Contact / Liên Hệ Nhanh
+- **Email:** `vokiet3195@gmail.com`
+- **Zalo (Vietnam):** `0394 507 842`
+- **Portfolio:** [https://kietvt3195.github.io/portfolio/](https://kietvt3195.github.io/portfolio/)
