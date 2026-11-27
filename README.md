@@ -6,6 +6,11 @@
 
 ---
 
+### 🤖 Featured Open Agentic Web Entry
+- **AgenticFab (MVP Profile 0.3):** [Live App](https://kietvt3195.github.io/agentic-fab/) • [Repo](https://github.com/kietvt3195/agentic-fab) — Multi-agent structural 4040/4080 frame co-designer with Euler-Bernoulli deflection checks, FFD cut-list bin-packing, and SHA-256 signed RFQs.
+
+---
+
 ### 🚀 Try 3 Live Interactive Demos (Zero Static Mockups)
 | Service | Live Demo | Typical Turnaround | Starting Rate |
 | :--- | :--- | :---: | :--- |
